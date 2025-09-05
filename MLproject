@@ -1,0 +1,5 @@
+name: mlflow-optuna-demo
+
+entry_points:
+  main:
+    command: "python train.py"
